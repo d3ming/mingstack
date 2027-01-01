@@ -1,0 +1,30 @@
+{
+  "artifact_digest": "9ef007e31f1a9f31fb48bb6c3affe5fd5b1f34adfd29b5cc6cfd028089b56716",
+  "skills": [
+    "architecture-doc",
+    "audit-and-fix",
+    "code-audit",
+    "conviction-check",
+    "coupling-audit",
+    "data-first-design",
+    "decision-api",
+    "design-doc",
+    "dispatch",
+    "empirical-research",
+    "eval-tune",
+    "first-principles-audit",
+    "frontend-design",
+    "harness-audit",
+    "lead",
+    "mingstack-help",
+    "own-it",
+    "prevent",
+    "prior-art",
+    "release",
+    "sharpen-plan",
+    "simplify-audit",
+    "test-audit",
+    "write-better"
+  ],
+  "version": "0.7.6"
+}

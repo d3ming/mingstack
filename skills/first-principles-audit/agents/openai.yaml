@@ -1,0 +1,5 @@
+interface:
+  display_name: "First Principles Audit"
+  short_description: "Would we choose this design today? Prove it"
+policy:
+  allow_implicit_invocation: false

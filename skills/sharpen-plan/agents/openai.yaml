@@ -1,0 +1,5 @@
+interface:
+  display_name: "Sharpen Plan"
+  short_description: "Question the framing, check prior art, sharpen, then ship"
+policy:
+  allow_implicit_invocation: false

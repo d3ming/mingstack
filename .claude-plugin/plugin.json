@@ -1,0 +1,8 @@
+{
+  "name": "mingstack",
+  "description": "Agent skills for auditing and improving engineering workflows",
+  "author": {
+    "name": "d3ming"
+  },
+  "version": "0.7.6"
+}

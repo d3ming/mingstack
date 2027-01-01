@@ -1,0 +1,11 @@
+[upstream]
+repository = "https://github.com/mattpocock/skills"
+ref = "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
+license = "MIT"
+source_path = "skills/engineering/to-spec"
+updated_at = "2026-12-28"
+sync_strategy = "manual-adapt"
+
+[local]
+status = "upstream-adapted"
+notes = "Keeps no-interview synthesis, reading repo state and ADRs first, and testing seams. Splits into PRD and engineering design doc modes, drops the long user-story list, triage label and setup-skill dependency, asks only for blocking decisions, and publishes to a tracker document with a fallback."

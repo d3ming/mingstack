@@ -1,0 +1,5 @@
+interface:
+  display_name: "Prior Art"
+  short_description: "Find who solved this best and what to steal, adapt or skip"
+policy:
+  allow_implicit_invocation: false

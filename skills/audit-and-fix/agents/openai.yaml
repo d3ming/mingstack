@@ -1,0 +1,5 @@
+interface:
+  display_name: "Audit and Fix"
+  short_description: "Audit a codebase in parallel, fix what clears the bar, repeat"
+policy:
+  allow_implicit_invocation: false

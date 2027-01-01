@@ -1,0 +1,5 @@
+interface:
+  display_name: "Architecture Doc"
+  short_description: "Write, update or grade ARCHITECTURE.md"
+policy:
+  allow_implicit_invocation: false

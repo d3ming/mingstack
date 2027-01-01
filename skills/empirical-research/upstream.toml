@@ -1,0 +1,11 @@
+[upstream]
+repository = "https://github.com/DannyMac180/skills"
+ref = "c664d65d44b9a222ff0e928cd814f8627957166e"
+license = "MIT"
+source_path = "empirical-research/SKILL.md"
+updated_at = "2026-12-28"
+sync_strategy = "manual-adapt"
+
+[local]
+status = "upstream-adapted"
+notes = "Keeps the five-step evidence workflow, counter-evidence pass, principle scoring, policy-gap proposal, four-way verdict, and worked example. Sets disable-model-invocation: true and suggested-level/effort metadata for Mingstack, and uses the receiving repo's design and policy docs as sources for criteria."

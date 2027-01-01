@@ -1,0 +1,5 @@
+interface:
+  display_name: "Simplify Audit"
+  short_description: "Find code to delete, flatten or replace with strict types, and the checks to keep it"
+policy:
+  allow_implicit_invocation: false

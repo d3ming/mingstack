@@ -1,0 +1,5 @@
+interface:
+  display_name: "Code Audit"
+  short_description: "Trace live paths, catch structural and state bugs, and simplify code"
+policy:
+  allow_implicit_invocation: false

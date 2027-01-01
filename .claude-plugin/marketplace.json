@@ -1,0 +1,14 @@
+{
+  "name": "mingstack",
+  "description": "Mingstack agent skills",
+  "owner": {
+    "name": "d3ming"
+  },
+  "plugins": [
+    {
+      "name": "mingstack",
+      "source": "./",
+      "description": "Agent skills for auditing and improving engineering workflows"
+    }
+  ]
+}

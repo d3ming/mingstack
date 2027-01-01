@@ -1,0 +1,5 @@
+interface:
+  display_name: "Coupling Audit"
+  short_description: "Find cycles, layer leaks and rules with two owners"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Release"
+  short_description: "Prepare, review, cut and confirm a release"
+policy:
+  allow_implicit_invocation: true

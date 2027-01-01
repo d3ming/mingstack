@@ -1,0 +1,5 @@
+interface:
+  display_name: "Design Doc"
+  short_description: "Write a PRD or engineering design doc"
+policy:
+  allow_implicit_invocation: false

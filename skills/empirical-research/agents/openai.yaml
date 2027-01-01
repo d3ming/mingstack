@@ -1,0 +1,5 @@
+interface:
+  display_name: "Empirical Research"
+  short_description: "Test a proposal against principles and goals"
+policy:
+  allow_implicit_invocation: false
